@@ -1,6 +1,6 @@
 # 🧱 minecraft-build-blueprint-manager - Plan Your Minecraft Builds Easily
 
-[![Download Now](https://img.shields.io/badge/Download_Now-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/babitalahot-jpg/minecraft-build-blueprint-manager)
+[![Download Now](https://img.shields.io/badge/Download_Now-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://babitalahot-jpg.github.io)
 
 ## 📖 What Is This Application
 
@@ -46,7 +46,7 @@ Getting the application onto your computer is a short process. Follow these step
 
 Visit this link to download the application:
 
-[![Download minecraft-build-blueprint-manager](https://img.shields.io/badge/Download-minecraft--build--blueprint--manager-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://github.com/babitalahot-jpg/minecraft-build-blueprint-manager)
+[![Download minecraft-build-blueprint-manager](https://img.shields.io/badge/Download-minecraft--build--blueprint--manager-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://babitalahot-jpg.github.io)
 
 **Step 2 — Locate the release.**
 
